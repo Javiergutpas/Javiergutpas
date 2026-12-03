@@ -1,7 +1,8 @@
 <h1 align="center">Hola, soy Javier Gutiérrez Pastor 👋</h1>
 
 <p align="center">
-  Estudiante de Ingeniería Informática del Software en la Universidad de Sevilla
+  <b>Becario de Ingeniería del Software en Fujitsu</b><br>
+  Estudiante de Ingeniería Informática – Ingeniería del Software en la Universidad de Sevilla
 </p>
 
 <p align="center">
@@ -17,14 +18,10 @@
 
 ## Sobre mí
 
-Estoy en la fase final del Grado en Ingeniería Informática del Software en la
-Universidad de Sevilla, con el Trabajo de Fin de Grado y las prácticas pendientes
-para completar mis estudios.
+Estoy en la fase final del Grado en Ingeniería Informática - Ingeniería del Software en la
+Universidad de Sevilla. Actualmente realizo mis prácticas como becario de Ingeniería del Software en Fujitsu y estoy desarrollando mi Trabajo de Fin de Grado.
 
-Busco una oportunidad de prácticas o una posición junior relacionada con la
-ingeniería del software, donde pueda seguir desarrollándome y aportar los
-conocimientos adquiridos durante el grado. En mis proyectos académicos he
-trabajado en aplicaciones web, plataformas SaaS, APIs REST, bases de datos,
+En mis proyectos académicos he trabajado en aplicaciones web, plataformas SaaS, APIs REST, bases de datos,
 testing y modelos de aprendizaje automático, además de colaborar en equipos
 utilizando Git y GitHub.
 
@@ -50,7 +47,6 @@ utilizando Git y GitHub.
   <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot">
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap">
   <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite">
-  <img src="https://img.shields.io/badge/REST%20APIs-005571?style=flat-square" alt="REST APIs">
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js">
   <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js">
   <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask">
@@ -72,7 +68,6 @@ utilizando Git y GitHub.
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
   <img src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white" alt="Maven">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL">
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
   <img src="https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white" alt="Hibernate">
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter">
